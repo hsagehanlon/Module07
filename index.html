@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luigi's Italian Restaurant</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">Luigi's Italian Restaurant</div>
+
+      <input type="checkbox" id="menu-toggle">
+
+      <label for="menu-toggle" class="hamburger">
+        <span class="sr-only">Toggle navigation menu</span>
+        &#9776;
+      </label>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Featured Dishes</a></li>
+          <li><a href="#info">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <h1>Authentic Italian Cuisine</h1>
+        <p>Fresh ingredients. Family recipes. Made with love.</p>
+        <a class="hero-btn" href="#menu">See featured dishes</a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-container">
+        <div class="about-text">
+          <h2>About Luigi’s</h2>
+          <p>
+            Luigi’s Italian Restaurant has been serving authentic Italian cuisine
+            to the Raleigh community with passion and tradition. Our recipes are
+            inspired by generations of family cooking, blending fresh ingredients,
+            handcrafted pasta, and wood-fired techniques to create unforgettable meals.
+          </p>
+          <p>
+            From our stone oven pizzas to our homemade desserts, every dish is
+            prepared with care and attention to detail. Whether you're joining us
+            for a cozy dinner, a family gathering, or a celebration, Luigi’s offers
+            a warm and welcoming atmosphere where food brings people together.
+          </p>
+        </div>
+
+        <div class="about-image">
+          <img src="img/pizzamaker.jpg" alt="Chef preparing pizza in a traditional brick oven">
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="featured">
+      <h2>Featured Dishes</h2>
+
+      <div class="food-container">
+        <figure class="dish">
+          <img src="img/pizza.jpg" alt="Wood-fired Margherita pizza topped with basil">
+          <figcaption>Wood-Fired Margherita Pizza</figcaption>
+        </figure>
+
+        <figure class="dish">
+          <img src="img/salad.jpg" alt="Seasonal Italian salad with tomatoes and greens">
+          <figcaption>Seasonal Italian Salad</figcaption>
+        </figure>
+
+        <figure class="dish">
+          <img src="img/tiramisu.jpg" alt="Slice of classic tiramisu dessert on a plate">
+          <figcaption>Classic Tiramisu</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="info" class="info">
+      <div class="info-cards">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">⏰</div>
+          <h3>Hours</h3>
+          <p>Mon–Thu: 11am–9pm<br>Fri–Sat: 11am–10pm<br>Sun: 12pm–8pm</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">📍</div>
+          <h3>Location</h3>
+          <p>Downtown Raleigh<br>215 Acorn Street</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">📞</div>
+          <h3>Call Ahead</h3>
+          <p>(919) 982-4752<br>Dine-in • Takeout</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Luigi's Italian Restaurant | Raleigh, NC</p>
+  </footer>
+
+</body>
+</html>
